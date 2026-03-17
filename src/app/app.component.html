@@ -1,0 +1,8 @@
+<app-header />
+<main>
+  <div id="dashboard">
+    <app-server-status [currentStatus]="currentStatus" />
+    <app-server-traffic [trafficData]="dummyTrafficData" [maxTraffic]="maxTraffic"/>
+    <app-support-tickets />
+  </div>
+</main>
