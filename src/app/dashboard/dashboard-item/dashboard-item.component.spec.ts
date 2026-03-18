@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ServerTrafficComponent } from './server-traffic.component';
+import { DashboardItemComponent } from './dashboard-item.component';
 
-describe('ServerTrafficComponent', () => {
-  let component: ServerTrafficComponent;
-  let fixture: ComponentFixture<ServerTrafficComponent>;
+describe('DashboardItemComponent', () => {
+  let component: DashboardItemComponent;
+  let fixture: ComponentFixture<DashboardItemComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ServerTrafficComponent]
+      imports: [DashboardItemComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(ServerTrafficComponent);
+    fixture = TestBed.createComponent(DashboardItemComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
